@@ -1,4 +1,5 @@
 Welcome to the programming-club-2019 wiki!
 
 Helpful links:
-
+https://www.geeksforgeeks.org/top-algorithms-and-data-structures-for-competitive-programming/
+https://www.dailycodingproblem.com/
